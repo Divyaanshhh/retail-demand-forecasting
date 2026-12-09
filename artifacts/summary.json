@@ -1,0 +1,51 @@
+{
+  "generated": "2026-12-09T17:32:48",
+  "n_skus": 3200,
+  "history_days": 730,
+  "horizon": 28,
+  "folds": 3,
+  "rounds": 350,
+  "last_obs": "2026-12-08",
+  "forecast_start": "2026-12-09",
+  "forecast_end": "2027-01-05",
+  "mae_lightgbm": 2.2703073024749756,
+  "mae_seasonal_naive": 3.930691957473755,
+  "mae_weekday_avg": 2.8952715396881104,
+  "mae_moving_avg": 2.75175404548645,
+  "lift_vs_seasonal_naive": 0.42241535916895,
+  "lift_vs_weekday_avg": 0.21585686476939514,
+  "wape_lightgbm": 0.3986351788043976,
+  "bias_lightgbm": -0.01174813974648714,
+  "interval_coverage_holdout": 0.8043861607142857,
+  "interval_width_holdout": 6.723975459876145,
+  "interval_nominal": 0.8,
+  "coverage_by_pattern": {
+    "Smooth": 0.8002401356059893,
+    "Intermittent": 0.8174335772044667,
+    "Erratic": 0.735885372112917,
+    "Lumpy": 0.7533482142857143
+  },
+  "leadtime_calibration": {
+    "0.8": 0.826171875,
+    "0.9": 0.9153459821428571,
+    "0.95": 0.9596763392857143,
+    "0.975": 0.9810714285714286,
+    "0.99": 0.9927455357142857
+  },
+  "leadtime_calibration_95_by_volume": {
+    "0-10": 0.9610290127988255,
+    "10-60": 0.9603618868952162,
+    "60-9999": 0.9570975416336241
+  },
+  "elasticity_spearman": 0.8871747827841139,
+  "arima_sample": 300,
+  "arima_subset": {
+    "Seasonal naive": 3.668492078781128,
+    "Weekday avg (4w)": 2.730634927749634,
+    "Moving avg (28d)": 2.568514585494995,
+    "ARIMA": 2.273864507675171,
+    "LightGBM": 2.1673035621643066
+  },
+  "lgbm_vs_arima_subset": 0.04686336637525235,
+  "fast_mode": false
+}
