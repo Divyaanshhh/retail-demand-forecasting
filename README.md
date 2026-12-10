@@ -4,11 +4,9 @@ A 28-day demand forecasting system for 3,200 retail products, with an interactiv
 
 **Stack:** Python · Pandas · LightGBM · ARIMA (statsmodels) · Streamlit · Plotly
 
-[![tests](https://github.com/your-github-username/retail-demand-forecasting/actions/workflows/ci.yml/badge.svg)](https://github.com/your-github-username/retail-demand-forecasting/actions)
+[![tests](../../actions/workflows/ci.yml/badge.svg)](../../actions/workflows/ci.yml)
 ![Python](https://img.shields.io/badge/python-3.10%2B-blue)
 ![License](https://img.shields.io/badge/license-MIT-green)
-
-**Live demo:** LIVE_DEMO_URL
 
 ![Command center](docs/command-center.png)
 
@@ -115,9 +113,3 @@ Write three tables to `data/` and run `python -m src.train`:
 * `future_plan.parquet`: the same columns without `units`, for the 28 days you want forecast
 
 Categories and festival lifts live in `src/config.py` and `src/calendar_utils.py`.
-
-## Resume bullets
-
-> **Retail Demand Forecasting System** | Python, Pandas, LightGBM, ARIMA, Streamlit
-> * Built a global LightGBM forecaster (Tweedie loss, recursive 28-day horizon) for 3,200 products using lag, rolling-window, calendar, festival and price/promo features; cut MAE 42% versus a seasonal-naive baseline and 22% versus a 4-week weekday average in a 3-fold rolling-origin backtest on a synthetic retail dataset.
-> * Added conformal prediction intervals (80.4% held-out coverage), a SARIMAX benchmark, and a Streamlit app with a promotion what-if simulator, SHAP-based forecast explanations and an inventory planner that sets safety stock from backtest error quantiles.
